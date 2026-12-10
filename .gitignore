@@ -13,6 +13,6 @@ dist/
 # Python
 __pycache__/
 *.py[cod]
-venv/
+.venv/
 .env
 EOF
