@@ -27,9 +27,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-)h^^fp)6mx1ljd%x6bg8f9d(x*b$gbmshvq3i*s$^z9wm=r#k('
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["bus-ticket-bookings-bycz.onrender.com","localhost",
+    "127.0.0.1",]
 
 
 # Application definition
@@ -70,6 +71,7 @@ MIDDLEWARE = [
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5174",
+    "https://bus-ticket-bookings.vercel.app",
 ]
 
 
