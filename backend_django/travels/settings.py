@@ -70,8 +70,10 @@ MIDDLEWARE = [
 ]
 
 CORS_ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+    "https://bus-ticket-bookings-delta.vercel.app",
+    
     "http://localhost:5174",
-    "https://bus-ticket-bookings-delta.vercel.app/",
 ]
 
 
