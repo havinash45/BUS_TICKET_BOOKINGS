@@ -1,0 +1,18 @@
+cat > .gitignore <<'EOF'
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+**/dist/
+
+# Vercel
+.vercel/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+EOF
